@@ -16,6 +16,28 @@ The program needs to move the missiles across the panel from left to right. The 
 
 ## Pseudocode
 
+Display the initial screen (or title screen if have time).
+Declare the variables to be used.
+Display instructions
+get a valid player name
+get a valid number of lives
+once both are entered, grey them out disabling later changes and unlock start button.
+When the user clicks ‘Start’, enable timers to start the game.
+Repeat
+Move missiles across the screen.
+Move the player’s character left, right, up or down in response to the arrow keys.
+If a missile reaches the right of the screen then
+Place missile back on the left of the screen
+	Increase score by 1.
+	Display the score.
+
+If a missile hits the player’s character then
+	Decrease lives by 1
+	Display the score.
+
+If lives reach 0 then display game over screen.
+
+Until user clicks the ‘Quit’ button or game is over.
 
 
 
