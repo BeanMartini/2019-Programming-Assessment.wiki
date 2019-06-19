@@ -12,8 +12,9 @@ Display score, number of lives remaining, players name, missiles moving left to 
 Lives as integer, score as an integer, area as rectangle, person as bitmap
 
 ## Processing:
-The program needs to move the missiles across the panel from left to right. The program needs to check for collisions between the person and the missiles, and whether the missiles have passed the player and hit the right edge of the screen; then update the score and lives appropriately. If a certain score is reached, the missiles speeds increase. Another timer will be used to animate the missiles, and another to animate the person. The program also needs to check for a keydown event to see whether the up, down, left or right arrow key was pressed, to move the person. There will also be a key up event to allow for smooth movement
+The program needs to move the missiles across the panel from left to right. The program needs to check for collisions between the person and the missiles, and whether the missiles have passed the player and hit the right edge of the screen; then update the score and lives appropriately. If a certain score is reached, the missiles speeds increase. Another timer will be used to animate the missiles, and another to animate the person. The program also needs to check for a keydown event to see whether the up, down, left or right arrow key was pressed, to move the person. There will also be a key up event to allow for smooth movement.
 
+## Pseudocode
 
 
 
