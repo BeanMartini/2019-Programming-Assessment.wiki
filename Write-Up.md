@@ -50,4 +50,4 @@ If lives reach 0 then display game over screen.
 Until user clicks the ‘Quit’ button or game is over.
 
 ## Initial Game Design
-
+![](file:///H:/Game%20design.PNG)
